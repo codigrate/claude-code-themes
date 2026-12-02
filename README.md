@@ -1952,7 +1952,7 @@ Inspired by a bioluminescent shore at night, where every wave breaking on the sa
 ---
 
 <p align="center">
-   <a href="https://codigrate.com/theme?product=patagonia&category=nature">
+   <a href="https://codigrate.com/theme?product=patagonia&platform=Claude%20Code">
       <img src="nature/patagonia-theme/icon.png" alt="Patagonia" width="160">
    </a>
 </p>
@@ -1962,6 +1962,8 @@ Inspired by a bioluminescent shore at night, where every wave breaking on the sa
    <br>
    (Premium)
 </h1>
+
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=patagonia&platform=Claude%20Code)
 
 ## Description
 
